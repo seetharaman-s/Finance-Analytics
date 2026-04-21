@@ -19,10 +19,10 @@ print(df.duplicated().sum())   # Count duplicate rows
 
 # ── Fix them ──
 
-# Option A: Drop rows with ANY missing values
+# Drop rows with ANY missing values
 df = df.dropna()
 
-# Option B: Fill missing values (better for numbers)
+# Fill missing values (better for numbers)
 df["amount"].fillna(0, inplace=True)
 
 # Drop exact duplicate rows
